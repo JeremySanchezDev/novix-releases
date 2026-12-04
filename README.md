@@ -1,7 +1,6 @@
 # N.O.V.I.X — descargas
 
-Instaladores de N.O.V.I.X para Windows 10/11 de 64 bits. Aquí no hay código
-fuente.
+Instaladores de N.O.V.I.X para Windows 10/11 de 64 bits.
 
 ## Instalar
 
